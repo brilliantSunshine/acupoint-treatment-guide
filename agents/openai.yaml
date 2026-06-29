@@ -1,0 +1,4 @@
+interface:
+  display_name: "Acupoint Treatment Guide"
+  short_description: "Plain-language TCM acupoint reasoning guide"
+  default_prompt: "Use $acupoint-treatment-guide to explain a beginner-friendly acupoint selection strategy for a common symptom."
